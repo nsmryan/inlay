@@ -1,4 +1,4 @@
-typ,description,value
+type,description,value
 uint3_be:16, version, 0
 uint1_be:16, type, 1
 uint1_be:16, secHeaderFlag, 0
