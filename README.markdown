@@ -213,3 +213,8 @@ as well as byte and bit offsets from the start of the structure.
 
 # License
 Inlay is licensed under either MIT or APACHE2, whichever you prefer.
+
+# Similar projects
+
+- [PDL](https://github.com/google/pdl/)
+- [Kaitai](https://kaitai.io)
